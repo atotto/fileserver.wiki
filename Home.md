@@ -3,6 +3,7 @@ latest version
 
 ```
 curl -s https://api.github.com/repos/atotto/fileserver/releases/latest | jq '.tag_name' -r
+curl -s https://api.github.com/repos/atotto/fileserver/releases/latest | grep tag_name | cut -d "\"" -f 4
 ```
 
 download
